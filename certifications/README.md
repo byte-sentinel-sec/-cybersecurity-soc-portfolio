@@ -26,4 +26,4 @@ Completed **October 28, 2026** — [PDF](./datacom-forage-cyber-security-operati
 - Practical tasks: Introduction to Cyber Security; Cybersecurity Risk Assessment
 
 ## TryHackMe — SOC Level 1 Path
-**In Progress — 46% Complete** · Profile: `https://tryhackme.com/p/byte09sentinel?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=e9ba71c5ea40&utm_source=copy&share_date=2026-12-10&sharerId=6acffd242087f8932de8c112`
+**In Progress — 46% Complete · [View TryHackMe Profile (byte09sentinel)](https://tryhackme.com/p/byte09sentinel)
